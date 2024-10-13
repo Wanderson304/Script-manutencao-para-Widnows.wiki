@@ -3,6 +3,8 @@
 Olá, esse script foi criado para realizar a limpeza automática das pastas temporárias temp, %temp% e Prefetch do Windows. 
 A execução deste script não afeta ou altera qualquer arquivo do Sistema Operacional ou pessoais.
 
+**Obs:** [[Indicado para automatizar a limpeza de arquivos temporários em seu parque de máquinas e servidores que não podem ser reiniciados]]
+
 **BAIXAR E INSTALAR**
 
 [_CLIQUE AQUI PARA ASSISTIR O VIDEO DE INSTALAÇÃO_](https://www.youtube.com/watch?v=IIEYHHB4Zzg) <br>
