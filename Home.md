@@ -4,15 +4,15 @@ Olá, esse script foi criado para realizar a limpeza automática das pastas temp
 
 **CÓDIGO DO SCRIPT**
 
-[CLIQUE AQUI](https://github.com/Wanderson304/Script-manutencao-para-Widnows/tree/main)<br>
+[_CLIQUE AQUI PARA ACESSAR CÓDIGO DO SCRIPT_](https://github.com/Wanderson304/Script-manutencao-para-Widnows/tree/main)<br>
 
 **BAIXAR**
 
-[CLIQUE AQUI PARA BAIXAR O App-manutencao-v1-1](https://github.com/Wanderson304/Script-manutencao-para-Widnows/blob/main/App-manutencao-v-1-1.rar) <br>
+[_CLIQUE AQUI PARA BAIXAR O App-manutencao-v1-1_](https://github.com/Wanderson304/Script-manutencao-para-Widnows/blob/main/App-manutencao-v-1-1.rar) <br>
 
 **FEEDBACK, OPINIÃO OU RELATAR UM PROBLEMA**
 
-[CLIQUE AQUI PARA ESCREVER](https://github.com/Wanderson304/Script-manutencao-para-Widnows/issues/1) <br>
+[_CLIQUE AQUI PARA ESCREVER SUA OPINIÃO_](https://github.com/Wanderson304/Script-manutencao-para-Widnows/issues/1) <br>
 
 **TELAS DO SCRIPT**
 
