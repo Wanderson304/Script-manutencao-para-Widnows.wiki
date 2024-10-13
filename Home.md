@@ -5,7 +5,7 @@ A execução deste script não afeta ou altera qualquer arquivo do Sistema Opera
 
 **BAIXAR E INSTALAR**
 
-[[Importante]]: Para o script funcionar você precisar baixa-lo na pasta de Downloads, do Windows, em seguida extraia o a pasta zipada e execute, 
+[[Importante]]: Para o script funcionar você precisar baixa-lo na pasta de Downloads, do Windows, em seguida extrair a pasta zipada e executar, 
 em modo administrador, o arquivo [[Setup.bat]]
 
 Após essa ação o script será instalado e realizará a limpeza das pastas temp, %temp% e Prefetch
