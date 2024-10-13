@@ -12,7 +12,7 @@ Olá, esse script foi criado para realizar a limpeza automática das pastas temp
 
 **FEEDBACK, OPINIÃO OU RELATAR UM PROBLEMA**
 
-[CLIQUE AQUI PARA ESCREVER](https://github.com/Wanderson304/Script-manutencao-para-Widnows/issues) <br>
+[CLIQUE AQUI PARA ESCREVER](https://github.com/Wanderson304/Script-manutencao-para-Widnows/issues/1) <br>
 
 **TELAS DO SCRIPT**
 
