@@ -8,10 +8,10 @@ Olá, esse script foi criado para realizar a limpeza automática das pastas temp
 
 **BAIXAR E INSTALAR**
 
-Obs: para o script funcinar você precisar baixa-lo na sua pasta de Downloads, em seguida extaria o arquivo e execute 
-em modo administrador o arquivo [[Setup.bat]]
+[[_Importante_]]: Para o script funcionar você precisar baixa-lo na pasta de Downloads, do Windows, em seguida extraia o a pasta zipada e execute, 
+em modo administrador, o arquivo [[Setup.bat]]
 
-Após essa ação o script será instalado e reaizar a limepza das pastas temp, %temp% e Prefetch
+Após essa ação o script será instalado e realizará a limpeza das pastas temp, %temp% e Prefetch
 sempre que seu Windows iniciar ou reiniciar.
 
 [_CLIQUE AQUI PARA BAIXAR O App-manutencao-v1-1_](https://github.com/Wanderson304/Script-manutencao-para-Widnows/blob/main/App-manutencao-v-1-1.rar) <br>
