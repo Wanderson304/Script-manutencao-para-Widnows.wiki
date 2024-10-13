@@ -7,7 +7,7 @@ A execução deste script não afeta ou altera qualquer arquivo do Sistema Opera
 
 [_CLIQUE AQUI PARA ASSISTIR O VIDEO DE INSTALAÇÃO_](https://www.youtube.com/watch?v=IIEYHHB4Zzg) <br>
 
-[_CLIQUE AQUI PARA BAIXAR O App-manutencao-v1-1_](https://onedrive.live.com/?authkey=%21AGJVkq%5FUOijLdRU&id=13191852B9D781BB%213871&cid=13191852B9D781BB) <br>
+[_CLIQUE AQUI PARA BAIXAR O App-manutencao-v1-1_](https://onedrive.live.com/?authkey=%21AGJVkq%5FUOijLdRU&id=13191852B9D781BB%213872&cid=13191852B9D781BB) <br>
 
 **CÓDIGO DO SCRIPT**
 
