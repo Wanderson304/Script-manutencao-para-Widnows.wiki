@@ -8,7 +8,7 @@ Olá, esse script foi criado para realizar a limpeza automática das pastas temp
 
 **BAIXAR E INSTALAR**
 
-[[_Importante_]]: Para o script funcionar você precisar baixa-lo na pasta de Downloads, do Windows, em seguida extraia o a pasta zipada e execute, 
+[[Importante]]: Para o script funcionar você precisar baixa-lo na pasta de Downloads, do Windows, em seguida extraia o a pasta zipada e execute, 
 em modo administrador, o arquivo [[Setup.bat]]
 
 Após essa ação o script será instalado e realizará a limpeza das pastas temp, %temp% e Prefetch
