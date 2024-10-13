@@ -11,7 +11,7 @@ A execução deste script não afeta ou altera qualquer arquivo do Sistema Opera
 
 **CÓDIGO DO SCRIPT**
 
-[_CLIQUE AQUI PARA ACESSAR CÓDIGO DO SCRIPT_](https://github.com/Wanderson304/Script-manutencao-para-Widnows/tree/main)<br>
+[_CLIQUE AQUI PARA ACESSAR O CÓDIGO DO SCRIPT_](https://github.com/Wanderson304/Script-manutencao-para-Widnows/tree/main)<br>
 
 **FEEDBACK, OPINIÃO OU RELATAR UM PROBLEMA**
 
