@@ -1,10 +1,7 @@
 **O QUE É ESSE SCRIPT**
 
-Olá, esse script foi criado para realizar a limpeza automática das pastas temporárias do Windows temp, %temp% e Prefetch. A execução deste script não afeta ou altera qualquer arquivo do Sistema Operacional.
-
-**CÓDIGO DO SCRIPT**
-
-[_CLIQUE AQUI PARA ACESSAR CÓDIGO DO SCRIPT_](https://github.com/Wanderson304/Script-manutencao-para-Widnows/tree/main)<br>
+Olá, esse script foi criado para realizar a limpeza automática das pastas temporárias temp, %temp% e Prefetch do Windows. 
+A execução deste script não afeta ou altera qualquer arquivo do Sistema Operacional ou pessoais.
 
 **BAIXAR E INSTALAR**
 
@@ -15,6 +12,10 @@ Após essa ação o script será instalado e realizará a limpeza das pastas tem
 sempre que seu Windows iniciar ou reiniciar.
 
 [_CLIQUE AQUI PARA BAIXAR O App-manutencao-v1-1_](https://github.com/Wanderson304/Script-manutencao-para-Widnows/blob/main/App-manutencao-v-1-1.rar) <br>
+
+**CÓDIGO DO SCRIPT**
+
+[_CLIQUE AQUI PARA ACESSAR CÓDIGO DO SCRIPT_](https://github.com/Wanderson304/Script-manutencao-para-Widnows/tree/main)<br>
 
 **FEEDBACK, OPINIÃO OU RELATAR UM PROBLEMA**
 
