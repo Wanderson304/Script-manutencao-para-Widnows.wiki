@@ -24,7 +24,4 @@ _**Script em execução**_
 
 ![image](https://github.com/user-attachments/assets/43b3c3dc-6bf5-443e-8b46-206777ae8d69) <br>
 
-
-
-
 By: Wanderson Silva
